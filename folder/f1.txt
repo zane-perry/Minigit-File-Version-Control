@@ -1,0 +1,14 @@
+#pragma once
+
+#include<iostream>
+#include<vector>
+#include "hash.hpp"
+
+using namespace std;
+
+
+enum GITOP {init, add, rm, commit, checkout, status};
+
+struct FileNode {
+    string name;
+    int version;

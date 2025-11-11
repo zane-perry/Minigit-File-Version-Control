@@ -1,0 +1,1 @@
+/usr/bin/c++   -std=c++17 -Wall -g  -rdynamic CMakeFiles/run_tests.dir/tests/test.cpp.o CMakeFiles/run_tests.dir/tests/test_helpers.cpp.o CMakeFiles/run_tests.dir/code_1/hash.cpp.o CMakeFiles/run_tests.dir/code_1/miniGit.cpp.o  -o run_tests  -lgtest_main -Wl,-Bstatic -lgtest -Wl,-Bdynamic -lpthread 

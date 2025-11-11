@@ -1,0 +1,16 @@
+#ifndef HASH_HPP
+#define HASH_HPP
+
+#include <string>
+#include <vector>
+
+
+using namespace std;
+
+struct  HashNode //hash node datastructure
+{
+    string key;
+    vector<int> commitNums;
+    struct HashNode* next;
+};
+

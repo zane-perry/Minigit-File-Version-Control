@@ -1,0 +1,18 @@
+// CPP program to implement hashing with chaining
+#include<iostream>
+#include "hash.hpp"
+
+
+using namespace std;
+
+//HELPER FUNCTIONS
+
+//Destructor helper to delete the SLL of a hash table index
+void deleteHash(HashNode* curr) {
+    HashNode* temp;
+    while(curr != nullptr) {
+        temp = curr;
+        curr = curr->next;
+        delete temp;
+    }
+}
